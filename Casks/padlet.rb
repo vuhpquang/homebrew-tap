@@ -1,7 +1,7 @@
 # Generated from packaging/homebrew/padlet.rb in vuhpquang/padlet — edit it there.
 cask "padlet" do
-  version "2.6.0"
-  sha256 "c765a47445e5a88eadc2f07b2903d35180d0f1dfe8e86432b65475f1bf6df02e"
+  version "2.7.0"
+  sha256 "d06a26376361647caea61e168cfd35546fe8ff1483f0be10e17c1d2c5a80bc5f"
 
   url "https://github.com/vuhpquang/padlet/releases/download/v#{version}/Padlet.dmg"
   name "Padlet"
